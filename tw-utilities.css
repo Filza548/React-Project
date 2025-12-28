@@ -1,0 +1,29 @@
+/* Custom Tailwind-like utilities with tw- prefix */
+.tw-container { width: 100%; }
+@media (min-width: 640px) { .tw-container { max-width: 640px; } }
+@media (min-width: 768px) { .tw-container { max-width: 768px; } }
+@media (min-width: 1024px) { .tw-container { max-width: 1024px; } }
+@media (min-width: 1280px) { .tw-container { max-width: 1280px; } }
+
+.tw-bg-blue-500 { background-color: #3b82f6; }
+.tw-bg-red-500 { background-color: #ef4444; }
+.tw-bg-green-500 { background-color: #22c55e; }
+
+.tw-text-white { color: #fff; }
+.tw-text-black { color: #000; }
+
+.tw-p-2 { padding: 0.5rem; }
+.tw-p-4 { padding: 1rem; }
+.tw-px-4 { padding-left: 1rem; padding-right: 1rem; }
+.tw-py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+
+.tw-m-4 { margin: 1rem; }
+.tw-mt-4 { margin-top: 1rem; }
+.tw-mb-4 { margin-bottom: 1rem; }
+
+.tw-rounded { border-radius: 0.25rem; }
+.tw-rounded-lg { border-radius: 0.5rem; }
+
+.tw-flex { display: flex; }
+.tw-grid { display: grid; }
+.tw-hidden { display: none; }
